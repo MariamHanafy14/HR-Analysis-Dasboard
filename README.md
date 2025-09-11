@@ -34,8 +34,10 @@ The HR Analysis Dashboard is designed with intuitive and interactive visualizati
 -  Clear and concise key performance indicators (KPIs) for quick understanding of HR health.
 - ℹ️ Tooltips provide additional details on hover for deeper analysis.
 
-![Dashboard Preview 1](link_to_your_dashboard_image1.png)
-![Dashboard Preview 2](link_to_your_dashboard_image2.png)
+![Dashboard Preview 1] <img width="938" height="527" alt="HR page1" src="https://github.com/user-attachments/assets/6f22d799-e7a9-4160-93ed-e85bdd1ac166" />
+
+![Dashboard Preview 2] <img width="938" height="528" alt="HR page2" src="https://github.com/user-attachments/assets/3d7c2335-2a45-49da-a0e8-47c14d00114f" />
+
 
 ---
 
