@@ -85,5 +85,5 @@ Based on the insights derived from the HR Analysis Dashboard, here are actionabl
 ## 7. ✍️ About Me
 
 - **Mariam Hanafy**
-- 📧 **Email:** mariaam.mohammed4@gmail.com
+- 📧 **Email:** mariamhanafy14@gmail.com
 - 🔗 **LinkedIn:** https://www.linkedin.com/in/mariamhanafy
